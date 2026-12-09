@@ -1,0 +1,13 @@
+{
+ "name": "rick-clips-sat",
+ "source": "reel-sat-prep SKILL.md, Default format: Rick's Clips (SLA-1862 format review, 9 Dec 2026)",
+ "note": "Our current SAT spec. Keys match report METRICS rows; value is the design target.",
+ "metrics": {
+  "duration": {"value": 43, "range": [40, 47]},
+  "speech.wps": {"value": 3.5, "range": [3.3, 3.7]},
+  "speech.words_per_sentence": {"value": 12, "range": [9, 15]},
+  "speech.pauses": {"value": 7, "range": [6, 8]},
+  "editing.shots": {"value": 20, "range": [18, 22]},
+  "editing.asl": {"value": 2.1, "range": [1.9, 2.4]}
+ }
+}

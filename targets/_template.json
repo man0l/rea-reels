@@ -1,0 +1,14 @@
+{
+ "name": "my-format",
+ "source": "where these numbers come from (spec doc, skill, issue)",
+ "note": "Copy to targets/<name>.json. Keys are report METRICS rows (scripts/ftlib/report.py); drop the ones you don't track.",
+ "metrics": {
+  "duration": {"value": 45},
+  "speech.wps": {"value": 3.0},
+  "speech.words_per_sentence": {"value": 10},
+  "speech.pauses": {"value": 8},
+  "editing.shots": {"value": 20},
+  "editing.asl": {"value": 2.2},
+  "hook.cuts_in_first_3s": {"value": 2}
+ }
+}

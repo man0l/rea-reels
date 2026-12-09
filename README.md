@@ -1,4 +1,6 @@
-# format-teardown
+# rea-reels: reverse engineer anything reels
+
+Reverse engineer reel formats. This repo holds the `format-teardown` skill.
 
 A Paperclip agent skill that tears down a short-form video format from its best videos and reports, with measured
 numbers and contact-sheet evidence, what our version is missing. See [SKILL.md](SKILL.md) for the workflow.
